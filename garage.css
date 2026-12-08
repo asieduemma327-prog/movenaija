@@ -1,0 +1,348 @@
+* {
+box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.body {
+    background-color: #ffff;
+}
+.hearder-container {
+    height: 72px;
+    justify-content: space-between;
+    padding-right: 64px;
+    padding-left: 64px;
+    background-color: #ffffff;
+    border: 1px  solid #E2E6E6;
+    display: flex;
+
+
+}
+.logo-container-main {
+    height: 40px;
+    width: 480px;
+    gap: 40px;
+    display: flex;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.nav-container {
+   display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo-container {
+    width: 95px;
+    height: 40px;
+}
+
+.nav-edit1 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    margin-right: 20px;
+    text-decoration: none;
+    
+}
+.nav-edit2 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    gap: 20px;
+    text-decoration: none;
+    margin-right: 20px;
+  
+}
+.nav-edit3 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    gap: 20px;
+    text-decoration: none;
+}
+.account-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  
+
+}
+
+.circle {
+    height: 40px;
+    font-weight: 700;
+    width: 40px;
+    font-size: 16px;
+    font-style: bold;
+    border-radius: 20px;
+    background-color:#C9E7E9;
+    color: #086975;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+.account-container >p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #191F20;
+    margin-top: 10px;
+}
+.results-section {
+    width: 390px;
+    padding: 24px 20px 24px 20px;
+    gap: 16px;
+}
+
+.results-edit {
+    width: 118px;
+    height: 17px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+    color: #087F8C;
+
+    margin-bottom: 10px;
+}
+
+.ikorodu-text {
+    width: 350px;
+    height: 54px;
+    font-family: Inter;
+    font-size: 22px;
+    font-weight: 700;
+    color: #191F20;
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+
+}
+.duration-box {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    width: 350px;
+
+    border: 1px solid #E2E6E6;
+    border-radius: 16px;
+
+}
+.estimate-edit {
+
+    width: 90px;
+    gap: 2px;
+    height: 47px;
+    margin-top: 10px;
+}
+.estimate-edit > h4 {
+    width: 85px;
+    height: 29px;
+    font-family: Inter;
+    font-weight: 700;
+    font-size: 24px;
+    color: #191F20;
+
+}
+.estimate-edit > p {
+    width: 89px;
+    height: 16px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 13px;
+    color: #59676A;
+
+}
+
+.journey-edit {
+    height: 47px;
+    width: 86px;
+    gap: 2px;
+    margin-top: 10px;
+
+}
+.journey-edit > h4 {
+    width: 86px;
+    height: 29px;
+    font-family: Inter;
+    font-weight: 700;
+    font-size: 24px;
+    color: #191F20;
+}
+.journey-edit > p {
+    width: 80px;
+    height: 16px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 13px;
+    color: #59676A;
+}
+
+.transfer-edit {
+    width: 51px;
+    height: 47px;
+    gap: 2px;
+    margin-top: 10px;
+}
+.transfer-edit > h4 {
+    width: 12px;
+    height: 29px;
+    font-family: Inter;
+    font-weight: 700;
+}
+.transfer-edit > p {
+    width: 80px;
+    height: 16px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 13px;
+    color: #59676A;
+}
+.journey-section {
+    width: 350px;
+    padding-top: 20px;
+    height: 377px;
+    border-radius: 16px;
+    border: 1px solid #E2E6E6;
+    gap: 18px;
+
+}
+.journey-step-edit {
+    width: 117px;
+    height: 21px;
+    font-family: Inter;
+    font-size: 17px;
+    font-weight: 600;
+    color: #191F20;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.journey-section {
+    margin-left: 10px;
+    gap: 10px;
+}
+.journey-step-edit {
+    width: 117px;
+    height: 21px;
+    margin-left: 10px;
+
+}
+.circle-container-new {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.circle-1-edit {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+    background-color: #087F8C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.circle-2-edit {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+    background-color: #D97706;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.circle-3-edit {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+    background-color: #59676A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 10px;
+}
+.circle-4-edit {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+    background-color: #2563EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.circle-5-edit {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+    background-color: #087F8C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.step-container > h4 {
+    width: 150px;
+    height: 19px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 16px;
+    color: #191F20;
+    
+}
+.step-container > p {
+    width: 260px;
+    height: 17px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+    color: #59676A;
+}
+.step-container3 > p {
+    width: 260px;
+    height: 17px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+    color: #59676A;
+    
+}
+.step-container3 > h4 {
+    width: 162px;
+    height: 19px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 16px;
+    color: #191F20;
+    
+}
+.step-container3 {
+    margin-top: 10px;
+}
+.circle-container-new5 {
+    display: flex;
+    gap: 10px;
+    margin-top: 23px;
+    
+}

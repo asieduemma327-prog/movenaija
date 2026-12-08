@@ -1,0 +1,266 @@
+* {
+box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.body {
+    background-color: #ffff;
+}
+.hearder-container {
+    height: 72px;
+    justify-content: space-between;
+    padding-right: 64px;
+    padding-left: 64px;
+    background-color: #ffffff;
+    border: 1px  solid #E2E6E6;
+    display: flex;
+
+
+}
+.logo-container-main {
+    height: 40px;
+    width: 480px;
+    gap: 40px;
+    display: flex;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.nav-container {
+   display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo-container {
+    width: 95px;
+    height: 40px;
+}
+
+.nav-edit1 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    margin-right: 20px;
+    text-decoration: none;
+    
+}
+.nav-edit2 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    gap: 20px;
+    text-decoration: none;
+    margin-right: 20px;
+  
+}
+.nav-edit3 {
+    font: inter;
+    font-weight: 500;
+    font-size: 15px;
+    color: #59676A;
+    font-style: Meduim;
+    gap: 20px;
+    text-decoration: none;
+}
+.account-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  
+
+}
+
+.circle {
+    height: 40px;
+    font-weight: 700;
+    width: 40px;
+    font-size: 16px;
+    font-style: bold;
+    border-radius: 20px;
+    background-color:#C9E7E9;
+    color: #086975;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+.account-container >p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #191F20;
+    margin-top: 10px;
+}
+.text-section {
+    height: 685px;
+    width: 390px;
+    padding-top: 24px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 24px;
+    gap: 24px;
+
+}
+.text-edit >h3 {
+    width: 350px;
+    height: 34px;
+    font-family: Inter;
+    font-size: 28px;
+    color: #191F20;
+    font-weight: 700;
+    margin-left: 5px;
+}
+.find-text-edit >p {
+    width: 350px;
+    height: 42px;
+    font-family: Inter;
+    font-size: 17px;
+    color: #59676A;
+    padding-top: 20px;
+
+}
+.from-edit {
+    width: 316px;
+    height: 60px;
+    border-radius: 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+    gap: 2px;
+}
+.from-edit >p {
+    font-family: Inter;
+    height: 16px;
+    width: 32px;
+    font-weight: 500;
+    font-size: 13px;
+    color: #778486;
+
+}
+.from-edit > h4 {
+    width: 112px;
+    height: 18px;
+    font-family: Inter;
+    font-size: 15px;
+    color: #191F20;
+}
+.arrow-icon-box {
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    border: 1px #087F8C;
+    background-color: #E7F4F5;
+    color: #087F8C;
+    font-size: 16px;
+    font-weight: 600;
+    padding-top: 7px;
+    padding-left: 5px;
+    padding-bottom: 7px;
+
+}
+.to-edit >p {
+    font-family: Inter;
+    height: 16px;
+    width: 32px;
+    font-weight: 500;
+    font-size: 13px;
+    color: #778486;
+
+}
+.to-edit > h4 {
+    width: 160px;
+    height: 18px;
+    font-family: Inter;
+    font-size: 15px;
+    color: #191F20;
+}
+.button-edit {
+    width: 316px;
+    height: 46px;
+    border-radius: 12px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-left: 24px;
+    padding-right: 24px;
+    background-color: #087F8C;
+    color: #FFFFFF;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: 20px;
+    border: 1px #087F8C;
+    cursor: pointer;
+       
+
+}
+.recent-edit {
+    height: 213px;
+    width: 350px;
+    border-radius: 20px;
+    margin-top: 150px;
+    gap: 4px;
+    border: 1px #E2E6E6;
+}
+.searches-container {
+    display: flex;
+    justify-content: space-between;
+}
+.searches-container > h4 {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 17px;
+    color: #191F20;
+    margin-bottom: 20px;
+
+}
+.searches-container > p {
+    height: 17px;
+    width: 36px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+    color: #087F8C;
+}
+.box1-edit {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+.icon-green-box {
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    background-color: #E7F4F5;
+    position: relative;
+
+}
+.icon-green-box i {
+    
+    position: absolute;
+    padding-top: 10px;
+    padding-left: 10px;
+    color: #087F8C;
+   
+}
+.text-edit-box {
+    width: 324px;
+    height: 78px;
+}
+.text-edit-box > p {
+    margin-top: 5px;
+    color: #59676A;
+    font-weight: 400;
+
+}
+.text-edit-box > h4 {
+    font-family: Inter;
+    font-size: 15px;
+    color: #191F20;
+    font-weight: 600px;
+}
